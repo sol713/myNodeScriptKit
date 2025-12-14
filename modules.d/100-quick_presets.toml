@@ -1,0 +1,75 @@
+[scripts]
+# 系统快捷脚本
+ssh_key_helper = "bash <(curl -sL raw.githubusercontent.com/NodeSeekDev/NodeScriptKit/refs/heads/main/shell_scripts/system_manage/ssh_key_helper.sh)"
+swap_manager = "bash <(curl -sL raw.githubusercontent.com/NodeSeekDev/NodeScriptKit/refs/heads/main/shell_scripts/system_manage/swap_manager.sh)"
+
+# 检测类脚本
+comprehensive_probe = "bash <(curl -sL https://run.NodeQuality.com)"
+ip_quality_probe = "bash <(curl -Ls https://IP.Check.Place)"
+streaming_unlock_probe = "bash <(curl -L -s check.unlock.media)"
+
+# 工具类脚本
+quick_docker_install = "bash <(curl -sL https://get.docker.com)"
+
+[[menus]]
+id = "quick_presets"
+title = "快速分类"
+sub_menus = [
+  "system_shortcuts",
+  "diagnostic_suite",
+  "tool_installers",
+]
+
+[[menus]]
+id = "system_shortcuts"
+title = "系统类"
+sub_menus = [
+  "ssh_key_helper",
+  "swap_manager",
+]
+
+[[menus]]
+id = "diagnostic_suite"
+title = "检测类"
+sub_menus = [
+  "comprehensive_probe",
+  "ip_quality_probe",
+  "streaming_unlock_probe",
+]
+
+[[menus]]
+id = "tool_installers"
+title = "工具类"
+sub_menus = [
+  "quick_docker_install",
+]
+
+[[menus]]
+id = "ssh_key_helper"
+title = "SSH 密钥助手"
+script = "ssh_key_helper"
+
+[[menus]]
+id = "swap_manager"
+title = "Swap 管理"
+script = "swap_manager"
+
+[[menus]]
+id = "comprehensive_probe"
+title = "综合检测"
+script = "comprehensive_probe"
+
+[[menus]]
+id = "ip_quality_probe"
+title = "IP 质量检测"
+script = "ip_quality_probe"
+
+[[menus]]
+id = "streaming_unlock_probe"
+title = "流媒体解锁检测"
+script = "streaming_unlock_probe"
+
+[[menus]]
+id = "quick_docker_install"
+title = "Docker 安装"
+script = "quick_docker_install"
